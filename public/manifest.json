@@ -1,0 +1,9 @@
+{
+  "name": "S-nag List",
+  "short_name": "S-nag List",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#E8E5DC",
+  "theme_color": "#333F46",
+  "icons": []
+}
